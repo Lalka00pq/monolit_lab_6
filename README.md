@@ -61,9 +61,9 @@ OPENROUTER_API_KEY: str = 'your_api_key_here'
 - Если API ключ не установлен, обработка будет пропущена, но PDF файлы все равно будут загружены
 
 ## Как запустить приложение
-1) Клонируйте репозитория
+1) Клонируйте репозитория (Ветку Hexagonal-architecture)
 ```bash
-git clone https://github.com/Lalka00pq/monolit_lab_6
+git clone --branch Hexagonal-architecture --single-branch https://github.com/Lalka00pq/monolit_lab_6
 ```
 2) Перейдите в папку
 ```bash
